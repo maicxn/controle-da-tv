@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Controle da TV",
+    "slug": "controle-tv",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#101317",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "CFBundleDevelopmentRegion": "pt-BR",
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSLocalNetworkUsageDescription": "O controle usa a rede Wi-Fi da casa para achar a TV e enviar os comandos para ela e para o PC.",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": false,
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#101317",
+        "foregroundImage": "./assets/icon-android.png"
+      }
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "expo-font"
+    ],
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    }
+  }
+}

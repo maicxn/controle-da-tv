@@ -1,0 +1,15 @@
+# Configuração e estado desta casa (use .env.exemplo e controle/config.exemplo.json)
+.env
+.env.*
+!.env.exemplo
+controle/config.json
+controle/estado.json
+controle/monitores-estado.json
+controle/tela-anterior.txt
+
+# Gerados
+dist/
+node_modules/
+__pycache__/
+*.log
+.DS_Store

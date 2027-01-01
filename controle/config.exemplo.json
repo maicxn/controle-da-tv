@@ -1,0 +1,19 @@
+{
+  "porta": 8123,
+  "entradaPc": "tvinput.hdmi1",
+  "abrirAoLigar": true,
+  "homeVolta": true,
+  "boaNoite": "desligar",
+  "bloquearSePcNaoFoiPedido": true,
+  "ocultarApps": [],
+  "apelidos": { "Alto-falantes": "Fone" },
+  "apps": [
+    { "id": "12", "nome": "Netflix" },
+    { "id": "837", "nome": "YouTube" }
+  ],
+  "jogos": [
+    { "id": "fc27", "nome": "FC 27", "abrir": "steam://rungameid/4080220" },
+    { "id": "outro", "nome": "Outro jogo", "programa": "C:\\Jogos\\jogo.exe", "argumentos": [] }
+  ],
+  "atalhos": []
+}

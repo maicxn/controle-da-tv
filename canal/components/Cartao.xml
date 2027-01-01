@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="Cartao" extends="Group">
+    <interface>
+        <!-- nome, imagem ("" mostra o nome), cor e grande; enviar antes de focado -->
+        <field id="dado" type="assocarray" onChange="aoReceberDado" />
+        <field id="focado" type="boolean" value="false" onChange="aoMudarFoco" />
+    </interface>
+    <script type="text/brightscript" uri="pkg:/components/Cartao.brs" />
+    <children>
+        <Group id="corpo">
+            <Poster id="imagem" loadSync="true" />
+            <Poster id="anel" translation="[-8,-8]" loadSync="true" visible="false" />
+        </Group>
+        <Animation id="crescer" duration="0.1" repeat="false" easeFunction="outQuad">
+            <Vector2DFieldInterpolator id="passos" key="[0.0,1.0]" keyValue="[[1.0,1.0],[1.05,1.05]]" fieldToInterp="corpo.scale" />
+        </Animation>
+    </children>
+</component>

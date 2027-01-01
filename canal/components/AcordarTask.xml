@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="AcordarTask" extends="Task">
+    <interface>
+        <field id="servidor" type="string" />
+        <!-- 12 digitos hexadecimais, sem separador -->
+        <field id="mac" type="string" />
+        <!-- resposta de /api/botoes; codigo diferente de 200 = nao ligou -->
+        <field id="resposta" type="assocarray" />
+    </interface>
+    <script type="text/brightscript" uri="pkg:/components/rede.brs" />
+    <script type="text/brightscript" uri="pkg:/components/AcordarTask.brs" />
+</component>

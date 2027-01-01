@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="PedidoTask" extends="Task">
+    <interface>
+        <field id="metodo" type="string" />
+        <field id="endereco" type="string" />
+        <field id="limite" type="integer" />
+        <!-- se preenchido, so faz o pedido depois que este endereco responder -->
+        <field id="sondar" type="string" />
+        <!-- se preenchido, abre este app da TV, sem o PC -->
+        <field id="app" type="string" />
+        <field id="resposta" type="assocarray" />
+    </interface>
+    <script type="text/brightscript" uri="pkg:/components/rede.brs" />
+    <script type="text/brightscript" uri="pkg:/components/PedidoTask.brs" />
+</component>

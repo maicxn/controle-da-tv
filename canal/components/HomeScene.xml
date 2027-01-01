@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="HomeScene" extends="Scene">
+    <interface>
+        <field id="entrada" type="assocarray" alwaysNotify="true" onChange="aoReceberEntrada" />
+    </interface>
+    <script type="text/brightscript" uri="pkg:/components/HomeScene.brs" />
+    <children>
+        <Poster loadSync="true" width="1280" height="720" uri="pkg:/images/fundo.jpg" />
+        <Label id="saudacao" translation="[64,36]" width="600" height="44" vertAlign="center" color="0xFFFFFFFF">
+            <Font role="font" uri="font:BoldSystemFontFile" size="30" />
+        </Label>
+        <Label id="relogio" translation="[916,36]" width="300" height="44" horizAlign="right" vertAlign="center" color="0xFFFFFFFF">
+            <Font role="font" uri="font:BoldSystemFontFile" size="34" />
+        </Label>
+        <Label id="clima" translation="[684,36]" width="408" height="44" horizAlign="right" vertAlign="center" color="0xC6CFDAFF">
+            <Font role="font" uri="font:SystemFontFile" size="24" />
+        </Label>
+        <Label text="No PC" translation="[64,106]" width="600" height="36" vertAlign="center" color="0xC6CFDAFF">
+            <Font role="font" uri="font:BoldSystemFontFile" size="26" />
+        </Label>
+        <Group id="jogos" translation="[64,152]" />
+        <Label id="tituloApps" text="Apps" translation="[64,398]" width="600" height="36" vertAlign="center" color="0xC6CFDAFF" visible="false">
+            <Font role="font" uri="font:BoldSystemFontFile" size="26" />
+        </Label>
+        <Group id="apps" translation="[64,444]" />
+        <Label id="status" translation="[64,620]" width="1152" height="42" vertAlign="center" color="0xFFFFFFFF">
+            <Font role="font" uri="font:SystemFontFile" size="28" />
+        </Label>
+        <Animation id="rolarJogos" duration="0.12" repeat="false" easeFunction="outQuad">
+            <Vector2DFieldInterpolator id="passosJogos" key="[0.0,1.0]" keyValue="[[64.0,152.0],[64.0,152.0]]" fieldToInterp="jogos.translation" />
+        </Animation>
+        <Animation id="rolarApps" duration="0.12" repeat="false" easeFunction="outQuad">
+            <Vector2DFieldInterpolator id="passosApps" key="[0.0,1.0]" keyValue="[[64.0,444.0],[64.0,444.0]]" fieldToInterp="apps.translation" />
+        </Animation>
+        <Timer id="tentar" duration="15" repeat="false" />
+        <Timer id="renovar" duration="900" repeat="false" />
+        <Timer id="minuto" duration="60" repeat="false" />
+    </children>
+</component>
